@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SwiftWave Internet — Fast, Reliable Wi‑Fi</title>
+  <meta name="description" content="SwiftWave delivers fast, reliable home and business Wi‑Fi with simple plans, no hidden fees, and 24/7 support." />
+  <!-- Open Graph & Twitter Card for SEO/social sharing -->
+  <meta property="og:title" content="SwiftWave Internet — Fast, Reliable Wi‑Fi" />
+  <meta property="og:description" content="SwiftWave delivers fast, reliable home and business Wi‑Fi with simple plans, no hidden fees, and 24/7 support." />
+  <meta property="og:image" content="./assets/img/logo1.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SwiftWave Internet — Fast, Reliable Wi‑Fi" />
+  <meta name="twitter:description" content="SwiftWave delivers fast, reliable home and business Wi‑Fi with simple plans, no hidden fees, and 24/7 support." />
+  <meta name="twitter:image" content="./assets/img/logo1.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="./" aria-label="Go to homepage">
+          <img src="./assets/img/logo.svg" alt="SwiftWave Internet logo" width="140" height="32" />
+        </a>
+        <button class="nav-toggle" aria-controls="nav" aria-expanded="false" aria-label="Toggle menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav id="nav" class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="./plans.html">Plans</a></li>
+            <li><a href="./coverage.html">Coverage</a></li>
+            <li><a href="./support.html">Support</a></li>
+            <li><a class="btn btn-primary" href="./plans.html#order">Get Started</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        
+        <div class="container grid-2">
+          <div class="hero-copy">
+            <div class="brand-inline">
+              <h1><span class="accent">Power your workday</span><br>with blazing‑fast, <br>never‑slow Wi‑Fi.</h1>
+            </div>
+            <p class="lead">Keep your work flowing — no slowdowns, no dropouts. International support. Truly unlimited data.</p>
+            <div class="actions">
+              <a class="btn btn-primary btn-hero-motion" href="#availability">
+                <span class="btn-text">Check Availability</span>
+                <span class="btn-shine"></span>
+              </a>
+              <a class="btn btn-outline" href="./plans.html">Find Your Plan</a>
+            </div>
+          </div>
+          <div class="hero-logo-holder" aria-hidden="true">
+            <div class="logo-holder float">
+              <div class="holder-sheen"></div>
+              <div class="brand-badge lg">
+                <img src="./assets/img/logo.svg" alt="SwiftWave brand logo" />
+              </div>
+            </div>
+          </div>
+         
+        </div>
+      </section>
+
+      <section id="availability" class="availability">
+        
+        <script>
+        // Animate the wave path from big to small and back
+        (function() {
+          var path = document.getElementById('wavePath');
+          if (!path) return;
+          var big = "M0,200 Q180,60 360,200 T720,200 T1080,200 T1440,200 V340 H0Z";
+          var small = "M0,120 Q180,100 360,120 T720,120 T1080,120 T1440,120 V340 H0Z";
+          var duration = 4200;
+          var start = null;
+          var direction = 1;
+          function lerp(a, b, t) {
+            return a + (b - a) * t;
+          }
+          function interpolatePath(t) {
+            // Interpolate only the control points (y values)
+            var y1 = lerp(200, 120, t);
+            var q1 = lerp(60, 100, t);
+            var y2 = lerp(200, 120, t);
+            var y3 = lerp(200, 120, t);
+            var y4 = lerp(200, 120, t);
+            return `M0,${y1} Q180,${q1} 360,${y2} T720,${y3} T1080,${y4} T1440,${y4} V340 H0Z`;
+          }
+          function animateWave(ts) {
+            if (!start) start = ts;
+            var elapsed = (ts - start) % duration;
+            var t = elapsed / duration;
+            // Ease in-out
+            t = t < 0.5 ? 2*t*t : -1+(4-2*t)*t;
+            if (direction === -1) t = 1 - t;
+            path.setAttribute('d', interpolatePath(t));
+            if (elapsed > duration/2) direction *= -1;
+            requestAnimationFrame(animateWave);
+          }
+          requestAnimationFrame(animateWave);
+        })();
+        </script>
+        <div class="container">
+          <form aria-label="Availability checker" onsubmit="event.preventDefault(); alert('We\'ll check your address and get back to you shortly.');">
+            <label class="visually-hidden" for="addr">Enter your address</label>
+            <input id="addr" type="text" placeholder="Enter your address (e.g., 123 Main St)" required />
+            <button class="btn btn-primary" type="submit">Check</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section split">
+        <div class="container split-inner enhanced-split-bg">
+          <div class="split-graphic-left">
+            <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="split-svg-float">
+              <circle cx="60" cy="60" r="50" fill="url(#splitGrad1)" fill-opacity="0.18"/>
+              <defs>
+                <linearGradient id="splitGrad1" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#22c55e"/>
+                  <stop offset="1" stop-color="#06b6d4"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <h2>Is your Wi‑Fi driving you crazy?</h2>
+            <p>Buffering videos and dropped calls waste time and money. You shouldn’t be stuck paying extra mobile data or waiting for pages to load.</p>
+          </div>
+          <div class="split-graphic-right">
+            <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="split-svg-float">
+              <rect x="20" y="20" width="80" height="80" rx="40" fill="url(#splitGrad2)" fill-opacity="0.13"/>
+              <defs>
+                <linearGradient id="splitGrad2" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#06b6d4"/>
+                  <stop offset="1" stop-color="#22c55e"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <h2>Your reliable, lightning‑fast solution</h2>
+            <p>We built a local, unlimited network so work just flows. Super‑fast speeds, truly unlimited data, and real 24/7 support from people in your community.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="benefits">
+        <div class="container">
+          <ul class="feature-list enhanced-benefits">
+            <li class="feature-animated">
+              <div class="icon icon-animated">⚡</div>
+              <h3>Ultra‑Fast Internet</h3>
+              <p>Stream, upload, and video‑call instantly on every device.</p>
+            </li>
+            <li class="feature-animated">
+              <div class="icon icon-animated">∞</div>
+              <h3>Truly Unlimited Data</h3>
+              <p>No caps, no throttling, no surprise fees. Use what you need.</p>
+            </li>
+            <li class="feature-animated">
+              <div class="icon icon-animated">🛟</div>
+              <h3>Always‑On Uptime</h3>
+              <p>Redundancy built‑in and real 24/7 local support.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="testimonials">
+        <div class="container testimonials-enhanced">
+          <h2 class="section-title">Trusted by International customers</h2>
+          <svg class="testimonials-bg-svg" width="320" height="120" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="160" cy="60" rx="140" ry="40" fill="url(#testiGrad)" fill-opacity="0.10"/>
+            <defs>
+              <linearGradient id="testiGrad" x1="0" y1="0" x2="320" y2="120" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#22c55e"/>
+                <stop offset="1" stop-color="#06b6d4"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="quotes">
+            <blockquote class="testimonial-animated">“No more buffering or dropped calls — it changed our game.” <span>— Aung M., café owner</span></blockquote>
+            <blockquote class="testimonial-animated">“I stopped paying extra mobile data because the home Wi‑Fi just works.” <span>— Cho T., store manager</span></blockquote>
+          </div>
+          
+        </div>
+      </section>
+
+      <section class="info">
+        <div class="container">
+          <h2 class="section-title">Everything you need to know</h2>
+          <div class="info-grid">
+            <article class="info-card">
+              <h3>Service areas</h3>
+              <p>We currently serve Myanmar, Thailand, Singapore, South Korea, and Japan. Enter your address above to confirm availability in your neighborhood.</p>
+            </article>
+            <article class="info-card">
+              <h3>Installation & equipment</h3>
+              <p>Most installs complete within a few days. We provide a Wi‑Fi 6 router on Plus and Gig plans, and we’ll help optimize placement for best coverage.</p>
+            </article>
+            <article class="info-card">
+              <h3>Guarantees & support</h3>
+              <p>Truly unlimited data, no contracts, and 24/7 International support. If something goes wrong, our team responds fast to keep you online.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="members">
+        <div class="container">
+          <h2 class="section-title">Our Team Members</h2>
+          <div class="member-grid">
+            <article class="member-card">
+              <div class="media">
+                <img src="./assets/img/sayargyi.jpg" alt="Member photo" width="160" height="160" />
+              </div>
+              <h3>Kyaw Htet Linn</h3>
+              <p>Network Engineer</p>
+            </article>
+            <article class="member-card">
+              <div class="media">
+                <img src="./assets/img/sayargyi2.jpg" alt="Member photo" width="160" height="160" />
+              </div>
+              <h3>Thura ArrMann Kyaw</h3>
+              <p>Customer Success</p>
+            </article>
+            <article class="member-card">
+              <div class="media">
+                <img src="./assets/img/sayargyi1.jpg" alt="Member photo" width="160" height="160" />
+              </div>
+              <h3>Zwe Mann Oo</h3>
+              <p>Field Technician</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="clients">
+        <div class="container">
+          <h2 class="section-title">Client Companies</h2>
+          <div class="logos">
+            <div class="logo"><img src="./assets/img/nasa-6.svg" alt="NASA client logo" width="128" height="48" /></div>
+            <div class="logo"><img src="./assets/img/tiktok-logo-2-3.svg" alt="TikTok client logo" width="128" height="48" /></div>
+            <div class="logo"><img src="./assets/img/burger-king-4.svg" alt="Burger King client logo" width="128" height="48" /></div>
+            <div class="logo"><img src="./assets/img/heidelberger-zement.svg" alt="Heidelberger Zement client logo" width="128" height="48" /></div>
+            <div class="logo"><img src="./assets/img/petrobras-2.svg" alt="Petrobras client logo" width="128" height="48" /></div>
+            <div class="logo"><img src="./assets/img/mercedes-benz-6.svg" alt="Mercedes-Benz client logo" width="128" height="48" /></div>
+          </div>
+          
+        </div>
+      </section>
+      <section class="contact-support" style="background:linear-gradient(90deg,#f0fff7,#e0f7ff);padding:32px 0 24px;">
+        <div class="container" style="text-align:center;">
+          <h2 class="section-title">Contact & Support</h2>
+          <p style="font-size:1.1rem;max-width:480px;margin:0 auto 18px;">Have questions or need help? Our team is here for you 24/7. Reach out and we’ll respond fast!</p>
+          <a href="mailto:support@swiftwave.com" class="btn btn-primary" aria-label="Email support">Email Support</a>
+          <span style="display:inline-block;margin:0 12px;">or</span>
+          <a href="tel:+959123456789" class="btn btn-outline" aria-label="Call support">Call +95 9 123 456 789</a>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="container">
+          <h2 class="section-title">Why SwiftWave</h2>
+          <ul class="feature-list">
+            <li>
+              <div class="icon">⚡</div>
+              <h3>Blazing Speeds</h3>
+              <p>Up to 1 Gbps with low latency for seamless streaming and gaming.</p>
+            </li>
+            <li>
+              <div class="icon">🛡️</div>
+              <h3>Secure by Default</h3>
+              <p>Automatic updates, encrypted traffic, and robust parental controls.</p>
+            </li>
+            <li>
+              <div class="icon">📞</div>
+              <h3>24/7 Support</h3>
+              <p>Real humans ready to help anytime via chat, phone, or email.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="plans-preview">
+        <div class="container">
+          <h2 class="section-title">Simple, transparent plans</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Starter</h3>
+              <p class="price"><span>$35</span>/mo</p>
+              <ul class="list">
+                <li>Up to 200 Mbps</li>
+                <li>Unlimited data</li>
+                <li>Free modem</li>
+              </ul>
+              <a class="btn btn-outline" href="./plans.html#starter">Choose Starter</a>
+            </article>
+            <article class="card featured">
+              <div class="badge">Most Popular</div>
+              <h3>Plus</h3>
+              <p class="price"><span>$55</span>/mo</p>
+              <ul class="list">
+                <li>Up to 600 Mbps</li>
+                <li>Unlimited data</li>
+                <li>Wi‑Fi 6 router</li>
+              </ul>
+              <a class="btn btn-primary" href="./plans.html#plus">Choose Plus</a>
+            </article>
+            <article class="card">
+              <h3>Gig</h3>
+              <p class="price"><span>$75</span>/mo</p>
+              <ul class="list">
+                <li>Up to 1 Gbps</li>
+                <li>Unlimited data</li>
+                <li>Priority support</li>
+              </ul>
+              <a class="btn btn-outline" href="./plans.html#gig">Choose Gig</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="container cta-inner">
+          <h2>Ready for better Wi‑Fi?</h2>
+          <a class="btn btn-primary" href="./plans.html#order">Get Started</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner redesigned-footer">
+        <div class="footer-col footer-brand">
+          <a class="logo footer-logo" href="./" aria-label="Go to homepage">
+            <img src="./assets/img/logo.svg" alt="SwiftWave Internet logo" width="120" height="28" />
+          </a>
+          <div class="footer-about">
+            <div class="about-title"><span class="about-icon">🌊</span> About SwiftWave</div>
+            <div class="about-text">Fast, reliable Wi‑Fi for homes and businesses. <br>Unlimited data. Transparent pricing. 24/7 local support.<br><span class="about-highlight">No contracts. No hidden fees.</span></div>
+          </div>
+        </div>
+        <div class="footer-col footer-links">
+          <div class="footer-links-title">Quick Links</div>
+          <nav aria-label="Footer">
+            <ul class="footer-links-list">
+              <li><a href="./plans.html">Plans</a></li>
+              <li><a href="./coverage.html">Coverage</a></li>
+              <li><a href="./support.html">Support</a></li>
+              <li><a href="#">Privacy</a></li>
+              <li><a href="#">Terms</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer-col footer-copy">
+          <div class="copyright-card">
+            <span class="copyright-icon">©️</span>
+            <span class="copyright-text">Copyright <span id="year"></span> SwiftWave Networks. All rights reserved.</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
+    <script>
+      // Ensure clicking the logo always reloads and resets the homepage
+      document.addEventListener('DOMContentLoaded', function() {
+        var logoLink = document.querySelector('header .logo');
+        if (logoLink) {
+          logoLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            // If already on home, force reload. If not, go to home.
+            if (window.location.pathname.endsWith('index.html') || window.location.pathname === '/' || window.location.pathname === '/index.html') {
+              window.location.reload();
+            } else {
+              window.location.href = './index.html';
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+  </html>
+
+

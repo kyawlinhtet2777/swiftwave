@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coverage — SwiftWave Internet</title>
+    <meta name="description" content="Check SwiftWave Internet coverage in your area." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="./">
+          <img src="./assets/img/logo.svg" alt="SwiftWave Internet" width="140" height="32" />
+        </a>
+        <button class="nav-toggle" aria-controls="nav" aria-expanded="false" aria-label="Toggle menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav id="nav" class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="./plans.html">Plans</a></li>
+            <li><a aria-current="page" href="./coverage.html">Coverage</a></li>
+            <li><a href="./support.html">Support</a></li>
+            <li><a class="btn btn-primary" href="./plans.html#order">Get Started</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="coverage">
+      <section class="coverage-hero">
+        <div class="coverage-inner">
+          <div class="coverage-card">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+              <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="19" cy="19" r="19" fill="#22c55e" fill-opacity=".13"/><path d="M19 10a9 9 0 1 1 0 18 9 9 0 0 1 0-18zm0 2a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm0 3.5a1 1 0 0 1 1 1v3.09l2.36 2.36a1 1 0 1 1-1.42 1.42l-2.5-2.5A1 1 0 0 1 18 18v-3.5a1 1 0 0 1 1-1z" fill="#22c55e"/></svg>
+              <h1 class="section-title" style="font-size:2rem;margin:0;">Check Coverage</h1>
+            </div>
+            <p>Enter your address to see if SwiftWave is available for you.</p>
+            <form aria-label="Coverage checker" onsubmit="event.preventDefault(); alert('Coverage lookup coming soon. We\'ll notify you!');">
+              <input id="coverage-address" required type="text" name="address" class="order-input" placeholder="123 Main St, City, ZIP" autocomplete="street-address" />
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">Check</button>
+              </div>
+            </form>
+          </div>
+          <div class="coverage-info-card">
+            <div class="available-title">Currently available in:</div>
+            <ul>
+              <li>Myanmar</li>
+              <li>Thailand</li>
+              <li>Singapore</li>
+              <li>South Korea</li>
+              <li>Japan</li>
+            </ul>
+            <div class="map-placeholder">Map coming soon</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="logo" href="./">
+          <img src="./assets/img/logo.svg" alt="SwiftWave Internet" width="120" height="28" />
+        </a>
+        <nav aria-label="Footer">
+          <ul>
+            <li><a href="./plans.html">Plans</a></li>
+            <li><a href="./coverage.html">Coverage</a></li>
+            <li><a href="./support.html">Support</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </nav>
+        <p class="copyright">© <span id="year"></span> SwiftWave Networks</p>
+      </div>
+    </footer>
+    <script src="./assets/js/main.js"></script>
+  </body>
+  </html>
+
+

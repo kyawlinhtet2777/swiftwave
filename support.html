@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Support — SwiftWave Internet</title>
+    <meta name="description" content="Get help with your SwiftWave Internet service. Browse FAQs or contact support 24/7." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="./">
+          <img src="./assets/img/logo.svg" alt="SwiftWave Internet" width="140" height="32" />
+        </a>
+        <button class="nav-toggle" aria-controls="nav" aria-expanded="false" aria-label="Toggle menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav id="nav" class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="./plans.html">Plans</a></li>
+            <li><a href="./coverage.html">Coverage</a></li>
+            <li><a aria-current="page" href="./support.html">Support</a></li>
+            <li><a class="btn btn-primary" href="./plans.html#order">Get Started</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="support">
+      <section class="container" style="padding:32px 0 16px;">
+        <h1 style="margin:0 0 8px;">Support</h1>
+        <p style="color:var(--muted); margin:0 0 16px;">Were here to help, 24/7. Browse FAQs or contact us.</p>
+        <div class="cards" style="grid-template-columns: 1fr 1fr;">
+          <div class="card">
+            <h2 style="margin-top:0;">FAQs</h2>
+            <details open>
+              <summary>How do I restart my router?</summary>
+              <p style="color:var(--muted);">Unplug the router for 30 seconds, then plug it back in. Wait 2 minutes.</p>
+            </details>
+            <details>
+              <summary>What speeds should I expect?</summary>
+              <p style="color:var(--muted);">Speeds vary by plan and network conditions. Use a wired connection for best results.</p>
+            </details>
+            <details>
+              <summary>How do I change my Wi‑Fi password?</summary>
+              <p style="color:var(--muted);">Open the SwiftWave app or visit the router admin page and update your password.</p>
+            </details>
+          </div>
+          <div class="card">
+            <h2 style="margin-top:0;">Contact us</h2>
+            <form aria-label="Contact support" onsubmit="event.preventDefault(); alert('Thanks! Support will reply shortly.');">
+              <label>Name
+                <input required type="text" name="name" class="order-input" autocomplete="name" />
+              </label>
+              <label style="display:block; margin-top:10px;">Email
+                <input required type="email" name="email" class="order-input" autocomplete="email" />
+              </label>
+              <label style="display:block; margin-top:10px;">Message
+                <textarea required name="message" rows="4" class="order-input" style="resize:vertical;"></textarea>
+              </label>
+              <div class="order-form-actions">
+                <button class="btn btn-primary" type="submit">Send</button>
+                <a class="btn btn-ghost" href="mailto:support@swiftwave.example">Email</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="logo" href="./">
+          <img src="./assets/img/logo.svg" alt="SwiftWave Internet" width="120" height="28" />
+        </a>
+        <nav aria-label="Footer">
+          <ul>
+            <li><a href="./plans.html">Plans</a></li>
+            <li><a href="./coverage.html">Coverage</a></li>
+            <li><a href="./support.html">Support</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </nav>
+        <p class="copyright">© <span id="year"></span> SwiftWave Networks</p>
+      </div>
+    </footer>
+    <script src="./assets/js/main.js"></script>
+  </body>
+  </html>
+
+

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Plans — SwiftWave Internet</title>
+    <meta name="description" content="Choose a SwiftWave Internet plan that fits your needs. Simple, transparent pricing with no contracts." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="./">
+          <img src="./assets/img/logo.svg" alt="SwiftWave Internet" width="140" height="32" />
+        </a>
+        <button class="nav-toggle" aria-controls="nav" aria-expanded="false" aria-label="Toggle menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav id="nav" class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a aria-current="page" href="./plans.html">Plans</a></li>
+            <li><a href="./coverage.html">Coverage</a></li>
+            <li><a href="./support.html">Support</a></li>
+            <li><a class="btn btn-primary" href="#order">Get Started</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="plans">
+      <section class="container" style="padding:32px 0 8px;">
+        <h1 style="margin:0 0 8px;">Choose your plan</h1>
+        <p style="color:var(--muted); margin:0 0 16px;">All plans include unlimited data and expert support. No contracts, cancel anytime.</p>
+        <div class="cards">
+          <article id="starter" class="card">
+            <h2>Starter</h2>
+            <p class="price"><span>$35</span>/mo</p>
+            <ul class="list">
+              <li>Up to 200 Mbps</li>
+              <li>Unlimited data</li>
+              <li>Free modem</li>
+            </ul>
+            <a class="btn btn-outline" href="#order">Select Starter</a>
+          </article>
+          <article id="plus" class="card featured">
+            <div class="badge">Most Popular</div>
+            <h2>Plus</h2>
+            <p class="price"><span>$55</span>/mo</p>
+            <ul class="list">
+              <li>Up to 600 Mbps</li>
+              <li>Unlimited data</li>
+              <li>Wi‑Fi 6 router</li>
+            </ul>
+            <a class="btn btn-primary" href="#order">Select Plus</a>
+          </article>
+          <article id="gig" class="card">
+            <h2>Gig</h2>
+            <p class="price"><span>$75</span>/mo</p>
+            <ul class="list">
+              <li>Up to 1 Gbps</li>
+              <li>Unlimited data</li>
+              <li>Priority support</li>
+            </ul>
+            <a class="btn btn-outline" href="#order">Select Gig</a>
+          </article>
+        </div>
+      </section>
+    <section class="contact-support" style="background:linear-gradient(90deg,#f0fff7,#e0f7ff);padding:32px 0 24px;">
+      <div class="container" style="text-align:center;">
+        <h2 class="section-title">Contact Us</h2>
+        <p style="font-size:1.1rem;max-width:480px;margin:0 auto 18px;">Have questions or need help? Our team is here for you 24/7. Reach out and we’ll respond fast!</p>
+        <a href="mailto:support@swiftwave.com" class="btn btn-primary" aria-label="Email support">Email Support</a>
+        <span style="display:inline-block;margin:0 12px;">or</span>
+        <a href="tel:+959123456789" class="btn btn-outline" aria-label="Call support">Call +95 9 123 456 789</a>
+      </div>
+    </section>
+
+      <section class="container compare">
+        <h2 class="section-title">Compare features</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Starter</th>
+                <th class="is-popular">Plus</th>
+                <th>Gig</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="feature">Max speed</td>
+                <td>200 Mbps</td>
+                <td class="is-popular">600 Mbps</td>
+                <td>1 Gbps</td>
+              </tr>
+              <tr>
+                <td class="feature">Data cap</td>
+                <td class="check">Unlimited</td>
+                <td class="check is-popular">Unlimited</td>
+                <td class="check">Unlimited</td>
+              </tr>
+              <tr>
+                <td class="feature">Router</td>
+                <td>Basic</td>
+                <td class="is-popular">Wi‑Fi 6</td>
+                <td>Wi‑Fi 6</td>
+              </tr>
+              <tr>
+                <td class="feature">Support</td>
+                <td>Standard</td>
+                <td class="is-popular">Priority</td>
+                <td>Priority</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="order" class="container" style="padding:8px 0 48px;">
+        <div class="cta-inner">
+          <div>
+            <h2 style="margin:0 0 8px;">Start your order</h2>
+            <p style="color:var(--muted); margin:0 0 12px;">Enter your details and we’ll confirm availability within 24 hours.</p>
+            <form aria-label="Start order" onsubmit="event.preventDefault(); alert('Thanks! We\'ll reach out shortly.');">
+              <div class="order-form-row">
+                <label>Full name
+                  <input required type="text" name="name" class="order-input" autocomplete="name" />
+                </label>
+                <label>Email
+                  <input required type="email" name="email" class="order-input" autocomplete="email" />
+                </label>
+              </div>
+              <label style="display:block; margin-top:10px;">Service address
+                <input required type="text" name="address" class="order-input" autocomplete="street-address" />
+              </label>
+              <div class="order-form-actions">
+                <button class="btn btn-primary" type="submit">Submit</button>
+                <a class="btn btn-ghost" href="./coverage.html">Check coverage</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="logo" href="./">
+          <img src="./assets/img/logo.svg" alt="SwiftWave Internet" width="120" height="28" />
+        </a>
+        <nav aria-label="Footer">
+          <ul>
+            <li><a href="./plans.html">Plans</a></li>
+            <li><a href="./coverage.html">Coverage</a></li>
+            <li><a href="./support.html">Support</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </nav>
+        <p class="copyright">© <span id="year"></span> SwiftWave Networks</p>
+      </div>
+    </footer>
+    <script src="./assets/js/main.js"></script>
+  </body>
+  </html>
+
+
